@@ -1,0 +1,29 @@
+{
+  "name": "cet252",
+  "version": "1.0.0",
+  "description": "",
+  "main": "API/server.js",
+  "scripts": {
+    "start": "npm start --prefix API",
+    "dev": "npm run dev --prefix API",
+    "db:init": "npm run db:init --prefix API",
+    "test": "npm test --prefix API"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "joi": "^18.1.2",
+    "morgan": "^1.10.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0",
+    "nodemon": "^3.1.14",
+    "testcafe": "^3.7.4"
+  }
+}
